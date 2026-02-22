@@ -1,0 +1,10 @@
+basePath: /api
+host: localhost:8080
+info:
+  contact: {}
+  description: Advanced REST API for fitness tracking, time-series aggregations, streaks,
+    and leaderboards.
+  title: Workout Tracker API
+  version: "1.0"
+paths: {}
+swagger: "2.0"
